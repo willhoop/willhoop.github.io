@@ -10,6 +10,19 @@ silently rewritten; what changed and why is stated.
 
 ---
 
+## [1.11.2] — 2026-12-02
+
+### Changed
+- **HoopaDex card: v5.78, and "seven ROM hacks", not six.** *Why:* HoopaDex 5.78 is pushed and live; the card
+  still said 5.63. HoopaDex added a seventh ROM hack after 5.63, so "six" was out of date.
+
+### Record
+- **Measured.** No portfolio figure changed. The card mirrors HoopaDex's CHANGELOG (newest release 5.78) and its
+  ROM-hack list (seven).
+- **Basis.** unchanged
+- **Supersedes.** The card's ~~v5.63~~ and ~~six ROM hacks~~.
+- **Owed to the next major.** Nothing.
+
 ## [1.11.1] — 2026-10-22
 
 ### Changed
