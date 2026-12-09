@@ -10,6 +10,17 @@ silently rewritten; what changed and why is stated.
 
 ---
 
+## [1.11.3] — 2026-12-09
+
+### Changed
+- **HoopaDex card: v5.81.** *Why:* HoopaDex 5.79, 5.80 and 5.81 are pushed and live; the card said 5.78.
+
+### Record
+- **Measured.** No portfolio figure changed. The card mirrors HoopaDex's CHANGELOG (newest release 5.81).
+- **Basis.** unchanged
+- **Supersedes.** The card's ~~v5.78~~.
+- **Owed to the next major.** Nothing.
+
 ## [1.11.2] — 2026-12-02
 
 ### Changed
