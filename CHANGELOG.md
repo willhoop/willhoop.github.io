@@ -10,6 +10,17 @@ silently rewritten; what changed and why is stated.
 
 ---
 
+## [1.11.8] — 2026-12-09
+
+### Changed
+- **HoopaDex card: v5.86.** *Why:* HoopaDex 5.86 (players' Tera picks for 495 Pokémon) is pushed and live; the card said 5.85.
+
+### Record
+- **Measured.** No portfolio figure changed. The card mirrors HoopaDex's CHANGELOG (newest release 5.86).
+- **Basis.** unchanged
+- **Supersedes.** The card's ~~v5.85~~.
+- **Owed to the next major.** Nothing.
+
 ## [1.11.7] — 2026-12-09
 
 ### Changed
