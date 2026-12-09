@@ -10,6 +10,17 @@ silently rewritten; what changed and why is stated.
 
 ---
 
+## [1.11.4] — 2026-12-09
+
+### Changed
+- **HoopaDex card: v5.82.** *Why:* HoopaDex 5.82 (Tera type picks) is pushed and live; the card said 5.81.
+
+### Record
+- **Measured.** No portfolio figure changed. The card mirrors HoopaDex's CHANGELOG (newest release 5.82).
+- **Basis.** unchanged
+- **Supersedes.** The card's ~~v5.81~~.
+- **Owed to the next major.** Nothing.
+
 ## [1.11.3] — 2026-12-09
 
 ### Changed
